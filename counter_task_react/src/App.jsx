@@ -5,12 +5,14 @@ import viteLogo from "./assets/vite.svg";
 import "./App.css";
 import CounterTask from "./components/CounterTask";
 import TaskCreation from "./components/TaskCreation";
+import Registration from "./components/Registration";
 
 function App() {
   return (
     <div>
       <CounterTask></CounterTask>
       <TaskCreation></TaskCreation>
+      <Registration></Registration>
     </div>
   );
 }
