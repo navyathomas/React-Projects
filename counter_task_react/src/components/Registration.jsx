@@ -34,7 +34,7 @@ function Registration() {
         <br />
 
         <div>
-          {" "}
+          <label>Email:</label>
           <input
             type="email"
             value={email}
@@ -43,14 +43,19 @@ function Registration() {
           ></input>
         </div>
         <br />
-        <input
-          type="password"
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          placeholder="Enter your Password"
-        ></input>
+        <div>
+          <label>Password:</label>
+          <input
+            type="password"
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+            placeholder="Enter your Password"
+          ></input>
+        </div>
+        <br />
         <button type="submit">Submit</button>
       </form>
+      <br />
     </div>
   );
 }
