@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 function TaskManger() {
   const [newTask, setNewTask] = useState("");
